@@ -1,0 +1,601 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Premium HDPE Pipes &amp; Coils for Modern Infrastructure</title>
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<!-- =================== STICKY ANNOUNCEMENT HEADER =================== -->
+<div id="sticky-header">
+  <div class="sticky-inner">
+    <span class="tagline">🏭 Premium HDPE Pipes &amp; Coils — Trusted by 500+ Industries Across India</span>
+    <button class="cta-btn-sm" onclick="openModal('quote')">Request a Quote</button>
+  </div>
+</div>
+
+<!-- =================== NAVIGATION =================== -->
+<nav id="main-nav">
+  <div class="nav-inner">
+    <div class="logo">
+      <div class="logo-icon">
+        <svg viewBox="0 0 24 24"><path d="M12 2L2 7v10l10 5 10-5V7L12 2zm0 2.18L20 8.5v7L12 19.32 4 15.5v-7L12 4.18z"/></svg>
+      </div>
+      <span class="logo-text">Euro<span>flex</span></span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#specs">Specifications</a></li>
+      <li><a href="#features">Features</a></li>
+      <li><a href="#applications">Applications</a></li>
+      <li><a href="#faq">FAQ</a></li>
+      <li><a href="#products">Products</a></li>
+    </ul>
+    <button class="nav-cta" onclick="openModal('quote')">Request a Quote</button>
+    <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- Mobile Menu -->
+<div class="mobile-menu" id="mobile-menu">
+  <a href="#specs">Specifications</a>
+  <a href="#features">Features</a>
+  <a href="#applications">Applications</a>
+  <a href="#faq">FAQ</a>
+  <a href="#products">Products</a>
+  <button class="btn-primary" onclick="openModal('quote'); closeMobileMenu();" style="width:fit-content;">Request a Quote</button>
+</div>
+
+<!-- =================== HERO =================== -->
+<section class="hero">
+  <div class="hero-bg-pattern"></div>
+  <div class="hero-inner">
+
+    <!-- Left: Copy -->
+    <div class="hero-content">
+      <div class="hero-badge">ISO 4427 Certified</div>
+      <h1 class="hero-title">
+        Premium HDPE Pipes<br />&amp; Coils for <span>Modern Infrastructure</span>
+      </h1>
+      <p class="hero-desc">
+        High-density polyethylene piping systems engineered for superior durability,
+        chemical resistance, and longevity — built for the demands of modern infrastructure.
+      </p>
+      <div class="hero-specs">
+        <span class="hero-spec">PE100 Material Grade</span>
+        <span class="hero-spec">PN4 to PN25 Pressure Rating</span>
+        <span class="hero-spec">20mm to 1200mm Diameter</span>
+        <span class="hero-spec">50-Year Design Life</span>
+        <span class="hero-spec">Corrosion Resistant</span>
+        <span class="hero-spec">Flexible &amp; Lightweight</span>
+      </div>
+      <div class="hero-price">
+        <div>
+          <div class="price-label">Starting From</div>
+          <div class="price-val">₹85,000 <span class="price-old">₹1,04,000</span></div>
+        </div>
+      </div>
+      <div class="hero-btns">
+        <button class="btn-primary" onclick="openModal('quote')">
+          <svg style="width:16px;height:16px;fill:#fff" viewBox="0 0 24 24">
+            <path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/>
+          </svg>
+          Request a Quote
+        </button>
+        <button class="btn-outline" onclick="openModal('datasheet')">Download Datasheet</button>
+      </div>
+    </div>
+
+    <!-- Right: Carousel -->
+    <div class="hero-carousel">
+      <div class="carousel-main" id="carouselMain">
+        <div class="img-placeholder" id="carouselImg" style="height:100%">
+          HDPE Pipe — High Density Polyethylene
+        </div>
+        <div class="zoom-lens" id="zoomLens">
+          <div class="img-placeholder" id="zoomImg"
+               style="width:300%;height:300%;position:absolute;top:0;left:0">HDPE</div>
+        </div>
+        <div class="carousel-nav">
+          <button class="carousel-btn" onclick="carouselPrev()" aria-label="Previous slide">&#8249;</button>
+          <button class="carousel-btn" onclick="carouselNext()" aria-label="Next slide">&#8250;</button>
+        </div>
+      </div>
+      <div class="carousel-thumbs" id="carouselThumbs">
+        <div class="carousel-thumb active" onclick="setSlide(0)">
+          <div class="img-placeholder" style="height:100%;font-size:9px">HDPE Pipe</div>
+        </div>
+        <div class="carousel-thumb" onclick="setSlide(1)">
+          <div class="img-placeholder" style="height:100%;font-size:9px">Coil</div>
+        </div>
+        <div class="carousel-thumb" onclick="setSlide(2)">
+          <div class="img-placeholder" style="height:100%;font-size:9px">Fitting</div>
+        </div>
+        <div class="carousel-thumb" onclick="setSlide(3)">
+          <div class="img-placeholder" style="height:100%;font-size:9px">Installation</div>
+        </div>
+        <div class="carousel-thumb" onclick="setSlide(4)">
+          <div class="img-placeholder" style="height:100%;font-size:9px">Factory</div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Brand trust strip -->
+  <div class="hero-brands">
+    <div class="hero-brands-inner">
+      <span class="brand-label">Trusted Partner of:</span>
+      <span class="brand-tag">EUROFLEX</span>
+      <span class="brand-tag">EUROFLEX PRO</span>
+      <span class="brand-tag">EUROFLEX ULTRA</span>
+      <span class="brand-tag">EUROFLEX MAX</span>
+      <span class="brand-tag">EUROFLEX PLUS</span>
+    </div>
+  </div>
+</section>
+
+<!-- =================== TECHNICAL SPECIFICATIONS =================== -->
+<section class="section-wrap specs-section" id="specs">
+  <div class="inner">
+    <div class="section-label">Technical Data</div>
+    <h2 class="section-title">Technical Specifications at a Glance</h2>
+    <p class="section-desc">
+      Comprehensive dimensional and performance specifications to support your
+      engineering and procurement decisions.
+    </p>
+    <div class="specs-table-wrap">
+      <table class="specs-table">
+        <thead>
+          <tr>
+            <th>Parameter</th>
+            <th>Specification</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>Material Grade</td><td>PE80 / PE100 (Black with blue / yellow stripe)</td></tr>
+          <tr><td>Standard Compliance</td><td>IS 4984:2016, ISO 4427, EN 12201, ASTM F714</td></tr>
+          <tr><td>Diameter Range</td><td>20mm – 1200mm (OD) as per SDR series</td></tr>
+          <tr><td>Pressure Rating (PN)</td><td>PN 4 to PN 25 (based on SDR &amp; PE grade)</td></tr>
+          <tr><td>Operating Temperature</td><td>–40°C to +60°C (continuous service)</td></tr>
+          <tr><td>Surface Finish</td><td>Smooth inner bore, corrugated or ribbed outer (dual-wall)</td></tr>
+          <tr><td>Available Length</td><td>6m, 12m straight pipes; coils up to 200m</td></tr>
+          <tr><td>Color Coding</td><td>Black (potable water blue), Yellow (gas), Green (irrigation)</td></tr>
+          <tr><td>Min. Bend Radius</td><td>20× OD at 20°C ambient</td></tr>
+          <tr><td>Design Life</td><td>50+ years at rated pressure and temperature</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <button class="datasheet-btn" onclick="openModal('datasheet')">
+      <svg style="width:16px;height:16px;fill:#fff" viewBox="0 0 24 24">
+        <path d="M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z"/>
+      </svg>
+      Download Full Technical Datasheet
+    </button>
+  </div>
+</section>
+
+<!-- =================== FEATURES =================== -->
+<section class="section-wrap features-section" id="features">
+  <div class="inner">
+    <div class="features-header">
+      <div class="section-label">Why Choose Us</div>
+      <h2 class="section-title">Built to Last. Engineered to Perform.</h2>
+      <p class="section-desc">From superior tolerances to certified quality, our HDPE systems deliver measurable advantages across every application.</p>
+    </div>
+    <div class="features-grid">
+      <div class="feature-card">
+        <div class="feature-icon">
+          <svg viewBox="0 0 24 24"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4z"/></svg>
+        </div>
+        <div class="feature-title">Superior Pressure Tolerance</div>
+        <p class="feature-desc">Rated from PN4 to PN25, our pipes withstand extreme pressures with consistent SDR tolerances, ensuring safety-critical performance in demanding conditions.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">
+          <svg viewBox="0 0 24 24"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-7 3c1.93 0 3.5 1.57 3.5 3.5S13.93 13 12 13s-3.5-1.57-3.5-3.5S10.07 6 12 6zm7 13H5v-.23c0-.62.28-1.2.76-1.58C7.47 15.82 9.64 15 12 15s4.53.82 6.24 2.19c.48.38.76.97.76 1.58V19z"/></svg>
+        </div>
+        <div class="feature-title">Exceptional Purity &amp; Compliance</div>
+        <p class="feature-desc">ISO 4427 and IS 4984 certified materials ensure zero contamination risk, making our pipes ideal for potable water, food processing, and pharmaceutical applications.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">
+          <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>
+        </div>
+        <div class="feature-title">Certified Third-Party Testing</div>
+        <p class="feature-desc">Every batch undergoes rigorous third-party quality assurance including hydrostatic testing, dimensional verification, and material certification from accredited labs.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">
+          <svg viewBox="0 0 24 24"><path d="M17 12h-5v5h5v-5zM16 1v2H8V1H6v2H5c-1.11 0-1.99.9-1.99 2L3 19c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2h-1V1h-2zm3 18H5V8h14v11z"/></svg>
+        </div>
+        <div class="feature-title">Cost-Effective Long-Term Value</div>
+        <p class="feature-desc">Minimal maintenance requirements and 50-year design life deliver a total cost of ownership significantly lower than traditional metal or concrete piping alternatives.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">
+          <svg viewBox="0 0 24 24"><path d="M12 22c1.1 0 2-.9 2-2h-4c0 1.1.9 2 2 2zm6-6v-5c0-3.07-1.64-5.64-4.5-6.32V4c0-.83-.67-1.5-1.5-1.5s-1.5.67-1.5 1.5v.68C7.63 5.36 6 7.92 6 11v5l-2 2v1h16v-1l-2-2z"/></svg>
+        </div>
+        <div class="feature-title">Eco-Friendly &amp; Sustainable</div>
+        <p class="feature-desc">HDPE is 100% recyclable with a minimal carbon footprint during production. Leak-free fusion joints eliminate water losses, supporting sustainable water management goals.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">
+          <svg viewBox="0 0 24 24"><path d="M19.35 10.04C18.67 6.59 15.64 4 12 4 9.11 4 6.6 5.64 5.35 8.04 2.34 8.36 0 10.91 0 14c0 3.31 2.69 6 6 6h13c2.76 0 5-2.24 5-5 0-2.64-2.05-4.78-4.65-4.96z"/></svg>
+        </div>
+        <div class="feature-title">Pan-India Technical Support</div>
+        <p class="feature-desc">Dedicated regional support teams provide on-site assistance, installation guidance, and rapid technical response across 28 states to keep your projects on schedule.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =================== FAQ =================== -->
+<section class="section-wrap faq-section" id="faq">
+  <div class="inner">
+    <div class="section-label">Support</div>
+    <h2 class="section-title">Frequently Asked Questions</h2>
+    <div class="faq-layout" style="margin-top:40px;">
+      <div class="faq-list">
+        <div class="faq-item open">
+          <button class="faq-question" onclick="toggleFaq(this)">
+            What diameter options are available for these pipes?
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">We offer HDPE pipes from 20mm to 1200mm outer diameter, covering SDR series 6 through 41. Custom diameters and wall thicknesses can be manufactured on request with a minimum order quantity.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" onclick="toggleFaq(this)">
+            How do I calculate the right pressure rating for my project?
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">Pressure rating depends on the PE material grade (PE80 or PE100), the SDR ratio, and operating temperature. Our technical team can assist with pressure class calculations based on your flow rates and system requirements — contact us for a free consultation.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" onclick="toggleFaq(this)">
+            What certifications do your HDPE pipes carry?
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">Our pipes are certified under IS 4984:2016, ISO 4427, EN 12201, and ASTM F714. We hold BIS marks, WRAS approvals for potable water applications, and third-party test certificates from accredited laboratories including SGS and TÜV.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" onclick="toggleFaq(this)">
+            What is the minimum order quantity for catalogue orders?
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">Standard MOQ is 500 meters for pipes up to 200mm and 100 meters for larger diameters. For coils, MOQ is typically 50 coil units. Bulk pricing tiers are available — request a quote for volume-specific pricing.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" onclick="toggleFaq(this)">
+            Do you offer installation and professional services?
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">Yes, we provide end-to-end professional services including site survey, installation supervision, butt fusion and electrofusion training, pressure testing, and commissioning support through our certified service partner network.</div>
+        </div>
+      </div>
+      <div class="faq-cta-box">
+        <h3>Still have questions?</h3>
+        <p>Our technical sales team is available Monday to Saturday, 9AM–6PM IST. Get personalised advice for your specific project requirements.</p>
+        <button class="btn-primary" onclick="openModal('quote')" style="width:fit-content;">Request a Call Back</button>
+        <div style="border-top:1px solid rgba(255,255,255,0.12);padding-top:16px;margin-top:8px;">
+          <div style="font-size:13px;color:rgba(255,255,255,0.5);margin-bottom:8px;">Or reach us directly</div>
+          <div style="font-size:14px;color:rgba(255,255,255,0.8);">📞 +91 70030 26616</div>
+          <div style="font-size:14px;color:rgba(255,255,255,0.8);margin-top:4px;">✉️ sales@euroflex-pipes.com</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =================== APPLICATIONS =================== -->
+<section class="section-wrap apps-section" id="applications">
+  <div class="inner">
+    <div class="section-label">Industries Served</div>
+    <h2 class="section-title">Versatile Applications Across Industries</h2>
+    <p class="section-desc">From municipal water networks to industrial chemical transfer, our HDPE systems are deployed across critical infrastructure worldwide.</p>
+    <div class="apps-grid">
+      <div class="app-card">
+        <div class="img-placeholder" style="height:100%;background:linear-gradient(135deg,#1a2a40,#2d4a70)">Agriculture &amp; Irrigation</div>
+        <div class="app-overlay"><span class="app-label">Agriculture &amp;<br/>Irrigation</span></div>
+      </div>
+      <div class="app-card">
+        <div class="img-placeholder" style="height:100%;background:linear-gradient(135deg,#1e3a2f,#2d5a45)">Municipal Water Supply</div>
+        <div class="app-overlay"><span class="app-label">Municipal<br/>Water Supply</span></div>
+      </div>
+      <div class="app-card">
+        <div class="img-placeholder" style="height:100%;background:linear-gradient(135deg,#3a1e1e,#5a2d2d)">Industrial Piping</div>
+        <div class="app-overlay"><span class="app-label">Industrial<br/>Piping Systems</span></div>
+      </div>
+      <div class="app-card">
+        <div class="img-placeholder" style="height:100%;background:linear-gradient(135deg,#1e1e3a,#2d2d5a)">Telecom Ducting</div>
+        <div class="app-overlay"><span class="app-label">Telecom &amp;<br/>Power Ducting</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =================== MANUFACTURING PROCESS =================== -->
+<section class="section-wrap mfg-section">
+  <div class="inner">
+    <div class="section-label">How We Make It</div>
+    <h2 class="section-title">Advanced HDPE Pipe Manufacturing Process</h2>
+    <div class="mfg-tabs">
+      <button class="mfg-tab active" onclick="setMfgTab(this,'extrusion')">Extrusion</button>
+      <button class="mfg-tab"        onclick="setMfgTab(this,'testing')">Testing</button>
+      <button class="mfg-tab"        onclick="setMfgTab(this,'finishing')">Finishing</button>
+      <button class="mfg-tab"        onclick="setMfgTab(this,'dispatch')">Dispatch</button>
+    </div>
+    <div class="mfg-content-grid">
+      <div>
+        <h3 class="mfg-step-title" id="mfgTitle">High-Grade Raw Material Selection</h3>
+        <p class="mfg-step-desc" id="mfgDesc">We source only virgin-grade PE100 and PE80 resin from certified global suppliers, ensuring consistent MFI (Melt Flow Index) and density for every production run. Incoming material is tested before use.</p>
+        <div class="mfg-bullets" id="mfgBullets">
+          <div class="mfg-bullet">PE100 grade resin with consistent MFI ≤ 0.3 g/10min</div>
+          <div class="mfg-bullet">UV stabilized carbon black at 2.5% loading</div>
+          <div class="mfg-bullet">Batch traceability from resin to finished product</div>
+          <div class="mfg-bullet">Incoming material QC by certified lab technicians</div>
+        </div>
+      </div>
+      <div class="mfg-img">
+        <div class="img-placeholder" style="height:100%">Manufacturing Process</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =================== TESTIMONIALS =================== -->
+<section class="section-wrap testimonials-section">
+  <div class="inner">
+    <div class="section-label text-center">Client Testimonials</div>
+    <h2 class="section-title text-center">Trusted Performance. Proven Results.</h2>
+    <p class="section-desc text-center">Hear from the engineers and procurement teams who rely on our products in mission-critical applications every day.</p>
+    <div class="testimonials-grid">
+      <div class="testimonial-card">
+        <div class="testimonial-stars">★★★★★</div>
+        <p class="testimonial-text">"The pipes held up perfectly through three monsoon cycles with zero joint failures. The fusion bonding quality is exceptional — we've replaced our entire distribution network with Euroflex."</p>
+        <div class="testimonial-author">
+          <div class="author-avatar">RK</div>
+          <div><div class="author-name">Rakesh Kumar</div><div class="author-role">Chief Engineer, Mumbai Municipal Corp.</div></div>
+        </div>
+      </div>
+      <div class="testimonial-card">
+        <div class="testimonial-stars">★★★★★</div>
+        <p class="testimonial-text">"Consistent dimensions, excellent documentation, and the technical support team responded within 2 hours to our on-site query. Highly recommended for large infrastructure projects."</p>
+        <div class="testimonial-author">
+          <div class="author-avatar">PS</div>
+          <div><div class="author-name">Priya Sharma</div><div class="author-role">Procurement Head, L&amp;T Infrastructure</div></div>
+        </div>
+      </div>
+      <div class="testimonial-card">
+        <div class="testimonial-stars">★★★★☆</div>
+        <p class="testimonial-text">"Price-to-quality ratio is unmatched in the market. We've been sourcing HDPE pipes from Euroflex for 6 years across 14 projects. Delivery timelines are always met."</p>
+        <div class="testimonial-author">
+          <div class="author-avatar">AM</div>
+          <div><div class="author-name">Arun Mehta</div><div class="author-role">Director, Mehta Agri Solutions Pvt. Ltd.</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =================== PRODUCTS PORTFOLIO =================== -->
+<section class="section-wrap portfolio-section" id="products">
+  <div class="inner">
+    <div class="section-label">Product Range</div>
+    <h2 class="section-title">Complete Piping Solutions Portfolio</h2>
+    <p class="section-desc">From standard pipes to engineered fittings and professional installation services, we offer a comprehensive ecosystem for your piping needs.</p>
+    <div class="portfolio-grid">
+      <div class="portfolio-card">
+        <div class="portfolio-img"><div class="img-placeholder img-placeholder-light">HDPE Pipes</div></div>
+        <div class="portfolio-info">
+          <div class="portfolio-name">HDPE Pipes &amp; Associates</div>
+          <p class="portfolio-desc">Full range of PE80/PE100 pressure pipes from 20mm to 1200mm for water, gas, and industrial applications.</p>
+          <span class="learn-more">Learn more →</span>
+        </div>
+      </div>
+      <div class="portfolio-card">
+        <div class="portfolio-img"><div class="img-placeholder img-placeholder-light">Professional Services</div></div>
+        <div class="portfolio-info">
+          <div class="portfolio-name">Professional Installation Services</div>
+          <p class="portfolio-desc">Expert butt fusion, electrofusion, and mechanical jointing by certified technicians with full project documentation.</p>
+          <span class="learn-more">Learn more →</span>
+        </div>
+      </div>
+      <div class="portfolio-card">
+        <div class="portfolio-img"><div class="img-placeholder img-placeholder-light">PLB-HT Tubing</div></div>
+        <div class="portfolio-info">
+          <div class="portfolio-name">PLB-HT Lining Pipes</div>
+          <p class="portfolio-desc">Permanently lubricated, high-tensile HDPE inner-duct tubing for cable protection in telecom and power sectors.</p>
+          <span class="learn-more">Learn more →</span>
+        </div>
+      </div>
+    </div>
+    <div style="text-align:center;margin-top:32px;">
+      <button class="btn-primary" onclick="openModal('quote')">Get a Custom Quote</button>
+    </div>
+  </div>
+</section>
+
+<!-- =================== RESOURCES & DOWNLOADS =================== -->
+<section class="section-wrap resources-section">
+  <div class="inner">
+    <div class="section-label">Downloads</div>
+    <h2 class="section-title">Resources &amp; Downloads</h2>
+    <p class="section-desc">Access our complete technical library including product catalogues, test certificates, installation manuals, and compliance documents.</p>
+    <div class="resources-grid">
+      <div class="resource-item">
+        <div class="resource-icon">📄</div>
+        <div>
+          <div class="resource-name">Product Catalogue 2024</div>
+          <div class="resource-type">PDF • 8.2 MB</div>
+        </div>
+        <button class="resource-dl" onclick="openModal('datasheet')">⬇ Download</button>
+      </div>
+      <div class="resource-item">
+        <div class="resource-icon">📋</div>
+        <div>
+          <div class="resource-name">Technical Datasheet — PE100 Pipes</div>
+          <div class="resource-type">PDF • 2.4 MB</div>
+        </div>
+        <button class="resource-dl" onclick="openModal('datasheet')">⬇ Download</button>
+      </div>
+      <div class="resource-item">
+        <div class="resource-icon">🔬</div>
+        <div>
+          <div class="resource-name">Third-Party Test Certificates</div>
+          <div class="resource-type">PDF • 1.8 MB</div>
+        </div>
+        <button class="resource-dl" onclick="openModal('datasheet')">⬇ Download</button>
+      </div>
+      <div class="resource-item">
+        <div class="resource-icon">🔧</div>
+        <div>
+          <div class="resource-name">Installation &amp; Fusion Manual</div>
+          <div class="resource-type">PDF • 5.1 MB</div>
+        </div>
+        <button class="resource-dl" onclick="openModal('datasheet')">⬇ Download</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =================== CTA BANNER =================== -->
+<div class="cta-banner">
+  <div class="cta-inner">
+    <div>
+      <h2 class="cta-title">Ready to Transform Your Infrastructure?</h2>
+      <p class="cta-desc">Talk to our technical sales team today. Get custom pricing, project support, and expert pipe selection guidance.</p>
+    </div>
+    <div class="cta-actions">
+      <button class="btn-primary" onclick="openModal('quote')">Request a Quote</button>
+      <button class="btn-outline" onclick="openModal('datasheet')">Download Catalogue</button>
+    </div>
+  </div>
+</div>
+
+<!-- =================== FOOTER =================== -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="footer-logo">
+          <div class="footer-logo-icon">
+            <svg style="width:18px;height:18px;fill:#fff" viewBox="0 0 24 24">
+              <path d="M12 2L2 7v10l10 5 10-5V7L12 2z"/>
+            </svg>
+          </div>
+          <span class="footer-logo-text">Euroflex</span>
+        </div>
+        <p class="footer-tagline">Premium HDPE Pipes &amp; Fittings for modern infrastructure, irrigation, and industrial applications.</p>
+        <div class="footer-contact">
+          <a href="tel:+917003026616">📞 +91 70030 26616</a>
+          <a href="mailto:sales@euroflex-pipes.com">✉️ sales@euroflex-pipes.com</a>
+          <a href="#">📍 Mumbai, Maharashtra, India</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Products</h4>
+        <ul>
+          <li><a href="#">HDPE Pressure Pipes</a></li>
+          <li><a href="#">HDPE Coils</a></li>
+          <li><a href="#">Fittings &amp; Couplings</a></li>
+          <li><a href="#">PLB-HT Tubing</a></li>
+          <li><a href="#">Sewage Pipes</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="#">About Us</a></li>
+          <li><a href="#">Manufacturing</a></li>
+          <li><a href="#">Quality &amp; Certifications</a></li>
+          <li><a href="#">Careers</a></li>
+          <li><a href="#">News &amp; Updates</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Support</h4>
+        <ul>
+          <li><a href="#">Technical Library</a></li>
+          <li><a href="#">Installation Guide</a></li>
+          <li><a href="#">Pressure Calculator</a></li>
+          <li><a href="#">Find a Distributor</a></li>
+          <li><a href="#" onclick="openModal('quote');return false;">Contact Sales</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span class="footer-copy">© 2024 Euroflex Pipes Pvt. Ltd. All rights reserved.</span>
+      <div class="footer-bottom-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+        <a href="#">Sitemap</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- =================== MODAL: REQUEST A QUOTE / CALL BACK =================== -->
+<div class="modal-overlay" id="modal-quote">
+  <div class="modal">
+    <button class="modal-close" onclick="closeModal('quote')" aria-label="Close">×</button>
+    <h2 class="modal-title">Request a call back</h2>
+    <div class="modal-divider"></div>
+    <div class="form-group">
+      <input class="form-input" type="text" placeholder="Full Name" />
+    </div>
+    <div class="form-group">
+      <input class="form-input" type="text" placeholder="Company Name" />
+    </div>
+    <div class="form-group">
+      <input class="form-input" type="email" placeholder="Email Address" />
+    </div>
+    <div class="form-group">
+      <div class="phone-row">
+        <div class="country-code">
+          +91
+          <svg viewBox="0 0 24 24"><path d="M7 10l5 5 5-5z"/></svg>
+        </div>
+        <input class="form-input phone-input" type="tel" placeholder="7003026616" />
+      </div>
+    </div>
+    <div class="modal-footer">
+      <button class="modal-submit" onclick="closeModal('quote')">Submit Form</button>
+    </div>
+  </div>
+</div>
+
+<!-- =================== MODAL: DOWNLOAD CATALOGUE / DATASHEET =================== -->
+<div class="modal-overlay" id="modal-datasheet">
+  <div class="modal">
+    <button class="modal-close" onclick="closeModal('datasheet')" aria-label="Close">×</button>
+    <h2 class="modal-title">Let us email the entire catalogue to you</h2>
+    <div class="modal-divider"></div>
+    <div class="form-group">
+      <label class="form-label">Your Email <span class="req">*</span></label>
+      <input class="form-input" type="email" placeholder="example@gmail.com" id="ds-email" />
+    </div>
+    <div class="form-group">
+      <label class="form-label">
+        Your Contact <span style="color:var(--text-muted);font-weight:400">(Optional)</span>
+      </label>
+      <input class="form-input" type="tel" placeholder="+91-0000000000" />
+    </div>
+    <div class="modal-footer">
+      <button class="modal-submit primary-submit" id="ds-submit" onclick="handleDatasheet()" disabled>
+        Download Brochure
+      </button>
+    </div>
+  </div>
+</div>
+
+<!-- JavaScript (loaded at end of body for performance) -->
+<script src="script.js"></script>
+</body>
+</html>
